@@ -1,11 +1,31 @@
 {
-  "date": "2026-12-04T15:32:07.345098+00:00",
+  "date": "2026-12-05T15:59:58.807899+00:00",
   "avertissement": "Articles a verifier : aucune recompense garantie.",
   "opportunites": [
     {
       "source": "Airdrops gratuits France",
+      "titre": "5 airdrops crypto gratuits à récupérer dès cette semaine - Yahoo Finance France",
+      "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFI3ZlgxUE90amFkUElUY2NuUkJSMEpmckFuaGtwWElBWFA1V0dNdmdtX3JLZmpVSzNzWkVKWFRUQ2lyVk56ZlRIUXhDLUltRldRd0M2YVp4LTQzUjZDM18wUkYtbWkwZ2NmeW5yNkJ5eWNqbzV4UHM2Qnp5RUtLTjlWS2pyMDRIdFlyMUwwQUhJZw?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Airdrops gratuits France",
       "titre": "Gagner des cryptos gratuitement : 14 méthodes pour gagner de la crypto-monnaie - Cryptonaute",
       "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqN1pQZ2dQLWo3R1hTdGZUNjMyOXhrdlZBb0RleFA0YTZnT2FkNFo4RlRpTmlpNmJBLXM1Vnc4X2ZmSDNld3FwMXJTZEpyamIycl9nbkwtSGZZN0loS2dsRE9NVVBuTzdlMTBv?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Airdrops gratuits France",
+      "titre": "Fiscalité des airdrops en 2024 - 2026 : Démystifier l'airdrop et son traitement fiscal en France - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TkNqLUotc0V5NTJvVkE2eXNXMEVkU2ZzSzNDRVozWVRrOGI2R2oxcTh6TWUwdkxYakViUFZjcFFTUUI2QnlqRHdDcjlyX1p3U3p5SUVsSEFSWDY2MURYX2o2MFNvV1Y0VjN1dEtpbldyQWs?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -26,16 +46,6 @@
       "source": "Airdrops gratuits France",
       "titre": "Guide complet : Qu'est-ce que le Crypto Airdrop ? - CryptoTicker.io",
       "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LZUptTEZna01aWEpZUFFKVDJ3QzNrd1M3SXBFbmQxS2s5T2NyY0tGejBqN01pQzNJcnljQVBBV1ZXd0NDOGR0cy0yRktuTnlzZU45Vg?oc=5",
-      "statut": "A verifier",
-      "categorie": "Non classe",
-      "recuperation_automatique": false,
-      "compatible_coinbase": null,
-      "compatible_kraken": null
-    },
-    {
-      "source": "Airdrops gratuits France",
-      "titre": "Fiscalité des airdrops en 2024 - 2026 : Démystifier l'airdrop et son traitement fiscal en France - Coin Academy",
-      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TkNqLUotc0V5NTJvVkE2eXNXMEVkU2ZzSzNDRVozWVRrOGI2R2oxcTh6TWUwdkxYakViUFZjcFFTUUI2QnlqRHdDcjlyX1p3U3p5SUVsSEFSWDY2MURYX2o2MFNvV1Y0VjN1dEtpbldyQWs?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -121,10 +131,87 @@
       "recuperation_automatique": false,
       "compatible_coinbase": null,
       "compatible_kraken": null
+    },
+    {
+      "source": "Kraken",
+      "titre": "Kraken Auto Earn : générez des rendements sans effort avec vos cryptos - Cryptoast",
+      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0hCNXo1ZGZGSkV0Sk9hNXZlbTdjVDlCT0lrUVJ6dVRSU2g1bTk3UTFJTC0zc3RIeDNXOEpDcVJ2Tm9nTENGaEV0ckVxUWdMX01teVZ2a3UtLTdtaEJINUNsWkkyQWNjQVpYTThsQXR5ZC0wcGJMZTd3MEd5Rm41d1F2UQ?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Kraken",
+      "titre": "Play to earn : les meilleurs jeux crypto pour gagner des cryptos en 2026 - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2lwbC1oMGQ4SWFMQ0tNRFdXYzcwcE54SUZQSDBuOTN2d1ViUGE1NEdfazY5RTJXa3ZuR3RtMmxNRFVMUkJ2SEhtVzRON1YyaFdxNDBwNHowNEN2MDIweDhBU3BlenFSTnE4LWptRXNBb2tsemRvVFVWZnVFVEY2ZE95Q28tWEtfaUVKUHk2WVlpN1hQbXFnajFsUUxMd01rR3Jnc3J0UE5fVXEyYlQ0ODZ1dk5mLXhUaGYzT0xR?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Kraken",
+      "titre": "Fiscalité du staking : comment déclarer les rewards crypto ? Quel impôt payer ? - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dlk0MWR5cE43dHJRb3FMcXIyWWhIZ1ZCQWRRT3p3M2pEUmN3eTUtQ2JuN21vTmZxQkZBVmRIMmJCQkpOcFdUTmt6VEwzVHJ3NzVESjI5d0lvR1pyR2dlRXNkQkd4a2daaVhZRXoySzVveVU?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Airdrops avant cotation",
+      "titre": "HODLer Airdrops ! ADI (ADI) World Premiere Listing sur KuCoin ! - KuCoin",
+      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmlqT2l0RlljS2lsUUI5eXlBRjFSZ1NrZHFKS2Z2VGZyUTlBdFNkVEVrRE5QcFlvSGJmd2tuTjV1OG9ZdVROOElUMzdFWmQ1czYxMnhGa0ZHUmZIUHZkMlBJVms1QlJ2QzhwcmQwSG1vV2RYVzBxcHlXRmVtSkJHdWJ5YXBrODE1VjVzVFhiTDNjOG1XTXZXaTlQVjR2OHM?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Airdrops avant cotation",
+      "titre": "Liste des meilleurs airdrops crypto à venir en 2026 - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84UEdiWW5Ba292cmtENzVQV0c4djhZeUV1b2k5Y3hjbzlhODlHb0JycnFUdXlZNC1LWGJidzhtYVMtLVM4S3NB?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Airdrops avant cotation",
+      "titre": "Qu'est-ce que le bot Telegram DOGS (DOGS) et comment réclamer l'airdrop ? - KuCoin",
+      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOel9VMm1EUGVjUFZBZzM1TC00UndkdmE1SUFJTGhrRFpVOUs1SU1Dck9HWFZxS1hxc0FYQ1YxSHFpbzlpRC1wSnFFSF9sRFdTZ21Uc3VpMFowSFFuY0VVQXdjX1hCeFFXQ2JiaFVCV0xnVmNDeVNWWldyOXNxQmQ2RW1RbElwb2dmN3JZYzRKSHh2eE53cGJuMVhB?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Nouveaux projets crypto",
+      "titre": "Meilleurs airdrops crypto 2026-2027 : les projets à ne pas louper - Cryptoast",
+      "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IVEIwbk1DTVlFbUdtMW1FNE5kRWtkWWxoTlBYdmRXaWdqREFaUXlfejhwd2xhN0llaDNFcm5nMjB3YWZOa3h5LTZ6Z0luNWRHR1Jr?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Nouveaux projets crypto",
+      "titre": "Guide complet de Crypto Airdrop : comment obtenir des jetons gratuitement - Binance",
+      "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IbnVPT0N0ci1NX0VYZkQzVUY1QlZ1OEdKTWZId3AzVXpkNEE4NVNIU2NkZU81eVpLUl9HMTdHWmw3ZG9HeHMwcVdKVlppRXcwNjhNVXR2Rm4yd1lYUEozUFhB?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
     }
   ],
-  "erreurs_sources": [
-    "Kraken: HTTPError: HTTP Error 429: Too Many Requests",
-    "Airdrops avant cotation: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "erreurs_sources": []
 }

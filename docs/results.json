@@ -1,7 +1,17 @@
 {
-  "date": "2026-12-06T16:02:06.155257+00:00",
+  "date": "2026-12-07T20:22:40.403284+00:00",
   "avertissement": "Articles a verifier : aucune recompense garantie.",
   "opportunites": [
+    {
+      "source": "Airdrops gratuits France",
+      "titre": "KuCoin annonce une promotion Futures Airdrop de 20 000 USDT destinée aux nouveaux inscrits - Traders Union",
+      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNanY3Smh1RHpwMzRyN1FxcHF5Y296SWVSS3I2UEZRczJ5TFh2MFdNZU5Tc2V4WHJPMmVVNDROVzJJTzdLbjZFSGpYbDlla3pvOVAtRjFXV3pidzRYa0RvVHQzRkhiYUd4N3dCS2I4X2prNHBYaWlsejJvbVd6V1dvVWU0VENTS0tHYW5wbXJ0RTFNTUR0?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
     {
       "source": "Airdrops gratuits France",
       "titre": "5 airdrops crypto gratuits à récupérer dès cette semaine - Yahoo Finance France",
@@ -53,6 +63,106 @@
       "compatible_kraken": null
     },
     {
+      "source": "Recompenses crypto",
+      "titre": "Meilleurs Play to Earn : Le TOP 4 des meilleurs P2E 2026 - icobench.com",
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XRTZkMWtNaXJQNm9iQkFpRnFCQWp4aVJSNXdQUWJGQ0hpbm9Ia1dfN3JLblhER3FybzFDeHBPVWx1WUQ3QUNpcXBiTnBHa2s1bGlUQW9UNVVvTE0?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Recompenses crypto",
+      "titre": "What is OKX Earn and How to Earn Passive Crypto Rewards - OKX",
+      "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CcUhqMzZHQjhua1JPQ1ZxTmZFcFJCZ1c0RUxDYS1VZFJlRXkySEFscGd5WHBVMFVYUUgydW5na1BNd0M1MkYwQ1N6a19hWTRYWkZ2SFVlazhYak9L?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Recompenses crypto",
+      "titre": "Five crypto tax tips for stress-free reporting - Bybit",
+      "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMS01NFNUdTU4SFZZUEtZXzMxbjhORkNuclFfOWFJT0ZaU3JaVHd6YnY0YjN3Q2QyV0dudThTTUwwS2dMMGxvdnBidUJWWWhGYmhmOGxmN0FXWG93dmxaalBNc2FEUVdqajk4?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Recompenses crypto",
+      "titre": "Comment Gagner du USDT Gratuit sur Binance : Un Guide Complet pour 2024 - Binance",
+      "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fbGZLM1BsM3NIQ3hNRW9Kd0M3UHFwLWtTVGxVdE0wa3BrMTZ4azVTeHhNYzBEQXgwb3NFYl9Cdnc3SjI1R3pTLUR3bndOUHltaDQ3Vl9HNzladXVUU01fQXVPSQ?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Recompenses crypto",
+      "titre": "Comment commencer avec Binance « Learn & Earn » ? - Binance",
+      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWdlbmtVMFpMUTFLMC1UWVNHWnJnOGs3RmxSUmNXcFd4UThhY0Jfbk5KbXJsY3NHU1BUVjlSNEJVVDN4WmJTYzhGZ3p0N0hLU0UxemdRR2FhOGdfR25fbk1BVkEzWmRrTGtmaV9Db0VINzU5QkNGQ0FVdkpzZGVZN1BzZXI?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Recompenses crypto",
+      "titre": "8 jeux gratuits qui vous permettent de gagner de l’argent - BeInCrypto",
+      "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDFMdmJUOVNVYlpveGF1VERDSG00RDcxVG5sNG1HMGlQWkVJR0gwX0N5N1BXVEg3N2UyWmFSSklsWXBJR1ZRVkM4Wmh3dGJLLUJhVEg2em92WTFRWUNoYm9ybFZMQ2lxLVBXMlJDb1ZWUThWaE5TRV9adndUVUtLazRvRVVPWTVLY3RwMHJwaw?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Recompenses crypto",
+      "titre": "Sites de minage de Bitcoin gratuits sans investissement en 2025 - KuCoin",
+      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORFFtOElSTmxsQW9GdHNWRWNCUXNTLUhuQzJEWkZVSXFfNzRQWlh2LUQ0TXU1MlMtX25rckF0eklzLXdzWFZWS2xpSEdXZzdFTVV4LTFISC1SMkJIeEpLWVdhUjhBUFYtSTVNRkpZMXUyTEtIMHprTkNSbnA3R1ZCQUxGaWlrUW1fSlNFYkdoeDNxTVI2WTFwb1NQQ0djSVRWZ2xzMDZWckJvdWFnQko4aWdlcVJiLTlObjk0TWxJN3lLTkNOR2NnaA?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Kraken",
+      "titre": "Kraken Auto Earn : générez des rendements sans effort avec vos cryptos - Cryptoast",
+      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0hCNXo1ZGZGSkV0Sk9hNXZlbTdjVDlCT0lrUVJ6dVRSU2g1bTk3UTFJTC0zc3RIeDNXOEpDcVJ2Tm9nTENGaEV0ckVxUWdMX01teVZ2a3UtLTdtaEJINUNsWkkyQWNjQVpYTThsQXR5ZC0wcGJMZTd3MEd5Rm41d1F2UQ?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Kraken",
+      "titre": "Play to earn : les meilleurs jeux crypto pour gagner des cryptos en 2026 - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2lwbC1oMGQ4SWFMQ0tNRFdXYzcwcE54SUZQSDBuOTN2d1ViUGE1NEdfazY5RTJXa3ZuR3RtMmxNRFVMUkJ2SEhtVzRON1YyaFdxNDBwNHowNEN2MDIweDhBU3BlenFSTnE4LWptRXNBb2tsemRvVFVWZnVFVEY2ZE95Q28tWEtfaUVKUHk2WVlpN1hQbXFnajFsUUxMd01rR3Jnc3J0UE5fVXEyYlQ0ODZ1dk5mLXhUaGYzT0xR?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Kraken",
+      "titre": "Fiscalité du staking : comment déclarer les rewards crypto ? Quel impôt payer ? - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dlk0MWR5cE43dHJRb3FMcXIyWWhIZ1ZCQWRRT3p3M2pEUmN3eTUtQ2JuN21vTmZxQkZBVmRIMmJCQkpOcFdUTmt6VEwzVHJ3NzVESjI5d0lvR1pyR2dlRXNkQkd4a2daaVhZRXoySzVveVU?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
       "source": "Airdrops avant cotation",
       "titre": "HODLer Airdrops ! ADI (ADI) World Premiere Listing sur KuCoin ! - KuCoin",
       "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmlqT2l0RlljS2lsUUI5eXlBRjFSZ1NrZHFKS2Z2VGZyUTlBdFNkVEVrRE5QcFlvSGJmd2tuTjV1OG9ZdVROOElUMzdFWmQ1czYxMnhGa0ZHUmZIUHZkMlBJVms1QlJ2QzhwcmQwSG1vV2RYVzBxcHlXRmVtSkJHdWJ5YXBrODE1VjVzVFhiTDNjOG1XTXZXaTlQVjR2OHM?oc=5",
@@ -81,11 +191,37 @@
       "recuperation_automatique": false,
       "compatible_coinbase": null,
       "compatible_kraken": null
+    },
+    {
+      "source": "Airdrops avant cotation",
+      "titre": "N°1 mondial pour la plupart des tokens, airdrops quotidiens, frais de transaction bas - MEXC",
+      "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE81MFlyb2hFeWF4d3o0UmNmMHdiWWRCWjlrVGFETzR4Q1pWYWJEdEZrdktaWnpXT3ZLamNGOXFkcWZra1VXSjE4?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Nouveaux projets crypto",
+      "titre": "Meilleurs airdrops crypto 2026-2027 : les projets à ne pas louper - Cryptoast",
+      "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IVEIwbk1DTVlFbUdtMW1FNE5kRWtkWWxoTlBYdmRXaWdqREFaUXlfejhwd2xhN0llaDNFcm5nMjB3YWZOa3h5LTZ6Z0luNWRHR1Jr?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Nouveaux projets crypto",
+      "titre": "Guide complet de Crypto Airdrop : comment obtenir des jetons gratuitement - Binance",
+      "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IbnVPT0N0ci1NX0VYZkQzVUY1QlZ1OEdKTWZId3AzVXpkNEE4NVNIU2NkZU81eVpLUl9HMTdHWmw3ZG9HeHMwcVdKVlppRXcwNjhNVXR2Rm4yd1lYUEozUFhB?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
     }
   ],
-  "erreurs_sources": [
-    "Recompenses crypto: HTTPError: HTTP Error 429: Too Many Requests",
-    "Kraken: HTTPError: HTTP Error 429: Too Many Requests",
-    "Nouveaux projets crypto: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "erreurs_sources": []
 }

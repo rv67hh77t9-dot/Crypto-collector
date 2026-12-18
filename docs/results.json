@@ -1,21 +1,11 @@
 {
-  "date": "2026-12-17T13:54:08.161999+00:00",
+  "date": "2026-12-18T13:30:24.786079+00:00",
   "avertissement": "Articles a verifier : aucune recompense garantie.",
   "opportunites": [
     {
       "source": "Airdrops gratuits France",
       "titre": "KuCoin propose une récompense en airdrop en USDT pour le trading et le parrainage sur les contrats à terme sur matières premières TradFi - Traders Union",
       "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnJrX0RTd3Rncnc0N1pYRzZPM3pGN2ZjcUdaS1ppZ0d4bDhnMHN6cTVlZVlyTy00b3ViWDRHb0dGS29kckZIQWlvQUlycmJMbWpGQmM4OGx2NjYtTWZ2dGVfQjdDLWxBcmRpeUIzN3FSMF8tRjhFaXJoWEtXcnBEelBHSllVb05icWtmTHVCclpDc3p4M1luX19SbVFjWUQ2?oc=5",
-      "statut": "A verifier",
-      "categorie": "Non classe",
-      "recuperation_automatique": false,
-      "compatible_coinbase": null,
-      "compatible_kraken": null
-    },
-    {
-      "source": "Airdrops gratuits France",
-      "titre": "KuCoin annonce le dernier jour de sa promotion hivernale d’airdrop de 100 USDT en contrats Futures - Traders Union",
-      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOazF6RmNEQU55NUxtTTM0RnBTVGU0R1BCc19keHR6d05KSkhYRENsN2RPbzBVZWdPTWZjTkViMGdoVW1tSjdIdDc4VFNRRW91czh3RC1lWTI4NHc3WkhBZGlzQm8wMDNpSU0wclpXTG5vM0kyVk5RMF9IbXNyRXZ1a1NweEtQT1FzOW9fY2FkMEFzUFpF?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -36,6 +26,16 @@
       "source": "Airdrops gratuits France",
       "titre": "Gagner des cryptos gratuitement : 14 méthodes pour gagner de la crypto-monnaie - Cryptonaute",
       "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqN1pQZ2dQLWo3R1hTdGZUNjMyOXhrdlZBb0RleFA0YTZnT2FkNFo4RlRpTmlpNmJBLXM1Vnc4X2ZmSDNld3FwMXJTZEpyamIycl9nbkwtSGZZN0loS2dsRE9NVVBuTzdlMTBv?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Airdrops gratuits France",
+      "titre": "KuCoin annonce le dernier jour de sa promotion hivernale d’airdrop de 100 USDT en contrats Futures - Traders Union",
+      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOazF6RmNEQU55NUxtTTM0RnBTVGU0R1BCc19keHR6d05KSkhYRENsN2RPbzBVZWdPTWZjTkViMGdoVW1tSjdIdDc4VFNRRW91czh3RC1lWTI4NHc3WkhBZGlzQm8wMDNpSU0wclpXTG5vM0kyVk5RMF9IbXNyRXZ1a1NweEtQT1FzOW9fY2FkMEFzUFpF?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -144,8 +144,8 @@
     },
     {
       "source": "Kraken",
-      "titre": "Kraken Auto Earn : générez des rendements sans effort avec vos cryptos - Cryptoast",
-      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0hCNXo1ZGZGSkV0Sk9hNXZlbTdjVDlCT0lrUVJ6dVRSU2g1bTk3UTFJTC0zc3RIeDNXOEpDcVJ2Tm9nTENGaEV0ckVxUWdMX01teVZ2a3UtLTdtaEJINUNsWkkyQWNjQVpYTThsQXR5ZC0wcGJMZTd3MEd5Rm41d1F2UQ?oc=5",
+      "titre": "Fiscalité du staking : comment déclarer les rewards crypto ? Quel impôt payer ? - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dlk0MWR5cE43dHJRb3FMcXIyWWhIZ1ZCQWRRT3p3M2pEUmN3eTUtQ2JuN21vTmZxQkZBVmRIMmJCQkpOcFdUTmt6VEwzVHJ3NzVESjI5d0lvR1pyR2dlRXNkQkd4a2daaVhZRXoySzVveVU?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -154,8 +154,8 @@
     },
     {
       "source": "Kraken",
-      "titre": "Fiscalité du staking : comment déclarer les rewards crypto ? Quel impôt payer ? - Coin Academy",
-      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dlk0MWR5cE43dHJRb3FMcXIyWWhIZ1ZCQWRRT3p3M2pEUmN3eTUtQ2JuN21vTmZxQkZBVmRIMmJCQkpOcFdUTmt6VEwzVHJ3NzVESjI5d0lvR1pyR2dlRXNkQkd4a2daaVhZRXoySzVveVU?oc=5",
+      "titre": "Kraken Auto Earn : générez des rendements sans effort avec vos cryptos - Cryptoast",
+      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0hCNXo1ZGZGSkV0Sk9hNXZlbTdjVDlCT0lrUVJ6dVRSU2g1bTk3UTFJTC0zc3RIeDNXOEpDcVJ2Tm9nTENGaEV0ckVxUWdMX01teVZ2a3UtLTdtaEJINUNsWkkyQWNjQVpYTThsQXR5ZC0wcGJMZTd3MEd5Rm41d1F2UQ?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -166,16 +166,6 @@
       "source": "Airdrops avant cotation",
       "titre": "Liste des meilleurs airdrops crypto à venir en 2026 - Coin Academy",
       "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84UEdiWW5Ba292cmtENzVQV0c4djhZeUV1b2k5Y3hjbzlhODlHb0JycnFUdXlZNC1LWGJidzhtYVMtLVM4S3NB?oc=5",
-      "statut": "A verifier",
-      "categorie": "Non classe",
-      "recuperation_automatique": false,
-      "compatible_coinbase": null,
-      "compatible_kraken": null
-    },
-    {
-      "source": "Airdrops avant cotation",
-      "titre": "Binance prendra en charge l’airdrop de Pepper (1000PEPPER) pour les détenteurs de Chiliz (CHZ) - Binance",
-      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3Q0NS11d0xiM2FpX29HUGpKcjlSVXNRRGNGYWc0ZUtOQnJyYjNaXzNvY1dRc0w3RUMxX0JJckp1ZGsydGpqVU5ZWTRIUmNZWm1Eek9SV0ZBZjFmYUl3ZEZnQXVBenQ4VEd1WEJWbUpZWGREMmhlLUMwTFk3T2VZOU1oM3JvWEhGR2ZlcHpMU01ONnJY?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,

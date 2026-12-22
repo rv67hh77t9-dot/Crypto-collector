@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21T16:27:47.536507+00:00",
+  "date": "2026-12-22T14:43:12.245082+00:00",
   "avertissement": "Articles a verifier : aucune recompense garantie.",
   "opportunites": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "source": "Airdrops gratuits France",
-      "titre": "KuCoin annonce le dernier jour de sa promotion hivernale d’airdrop de 100 USDT en contrats Futures - Traders Union",
-      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOazF6RmNEQU55NUxtTTM0RnBTVGU0R1BCc19keHR6d05KSkhYRENsN2RPbzBVZWdPTWZjTkViMGdoVW1tSjdIdDc4VFNRRW91czh3RC1lWTI4NHc3WkhBZGlzQm8wMDNpSU0wclpXTG5vM0kyVk5RMF9IbXNyRXZ1a1NweEtQT1FzOW9fY2FkMEFzUFpF?oc=5",
+      "titre": "Airdrops : peut-on encore gagner de l’argent grâce aux distributions de tokens ? - Traders Union",
+      "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdEtrdEs4aDd1clhBb0FGaUt2VUQzVlpSUHdYMDRpYXZUdl9FbWZLSmh2ZURESUg5OHdTOG5FcktpNXQwWXZxNkd2bVFiTUNPY0hvdU1YM3hCQko5dUt3V2hKc3dXb2k4WnFMRE1senZqREhoeUVfYzM3RmpYdWRYZF9sNkhqZw?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -44,8 +44,8 @@
     },
     {
       "source": "Airdrops gratuits France",
-      "titre": "Airdrops : peut-on encore gagner de l’argent grâce aux distributions de tokens ? - Traders Union",
-      "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdEtrdEs4aDd1clhBb0FGaUt2VUQzVlpSUHdYMDRpYXZUdl9FbWZLSmh2ZURESUg5OHdTOG5FcktpNXQwWXZxNkd2bVFiTUNPY0hvdU1YM3hCQko5dUt3V2hKc3dXb2k4WnFMRE1senZqREhoeUVfYzM3RmpYdWRYZF9sNkhqZw?oc=5",
+      "titre": "Fiscalité des airdrops en 2024 - 2026 : Démystifier l'airdrop et son traitement fiscal en France - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TkNqLUotc0V5NTJvVkE2eXNXMEVkU2ZzSzNDRVozWVRrOGI2R2oxcTh6TWUwdkxYakViUFZjcFFTUUI2QnlqRHdDcjlyX1p3U3p5SUVsSEFSWDY2MURYX2o2MFNvV1Y0VjN1dEtpbldyQWs?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -74,8 +74,8 @@
     },
     {
       "source": "Airdrops gratuits France",
-      "titre": "Fiscalité des airdrops en 2024 - 2026 : Démystifier l'airdrop et son traitement fiscal en France - Coin Academy",
-      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TkNqLUotc0V5NTJvVkE2eXNXMEVkU2ZzSzNDRVozWVRrOGI2R2oxcTh6TWUwdkxYakViUFZjcFFTUUI2QnlqRHdDcjlyX1p3U3p5SUVsSEFSWDY2MURYX2o2MFNvV1Y0VjN1dEtpbldyQWs?oc=5",
+      "titre": "Variational, ZyFAI, Flop : les airdrops crypto à faire en décembre 2026 - Cryptoast",
+      "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IVEIwbk1DTVlFbUdtMW1FNE5kRWtkWWxoTlBYdmRXaWdqREFaUXlfejhwd2xhN0llaDNFcm5nMjB3YWZOa3h5LTZ6Z0luNWRHR1Jr?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -191,17 +191,9 @@
       "recuperation_automatique": false,
       "compatible_coinbase": null,
       "compatible_kraken": null
-    },
-    {
-      "source": "Nouveaux projets crypto",
-      "titre": "Variational, ZyFAI, Flop : les airdrops crypto à faire en décembre 2026 - Cryptoast",
-      "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IVEIwbk1DTVlFbUdtMW1FNE5kRWtkWWxoTlBYdmRXaWdqREFaUXlfejhwd2xhN0llaDNFcm5nMjB3YWZOa3h5LTZ6Z0luNWRHR1Jr?oc=5",
-      "statut": "A verifier",
-      "categorie": "Non classe",
-      "recuperation_automatique": false,
-      "compatible_coinbase": null,
-      "compatible_kraken": null
     }
   ],
-  "erreurs_sources": []
+  "erreurs_sources": [
+    "Nouveaux airdrops: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }

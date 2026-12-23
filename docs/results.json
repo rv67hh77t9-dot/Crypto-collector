@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22T14:43:12.245082+00:00",
+  "date": "2026-12-23T14:31:31.269264+00:00",
   "avertissement": "Articles a verifier : aucune recompense garantie.",
   "opportunites": [
     {
       "source": "Airdrops gratuits France",
-      "titre": "KuCoin propose une récompense en airdrop en USDT pour le trading et le parrainage sur les contrats à terme sur matières premières TradFi - Traders Union",
-      "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnJrX0RTd3Rncnc0N1pYRzZPM3pGN2ZjcUdaS1ppZ0d4bDhnMHN6cTVlZVlyTy00b3ViWDRHb0dGS29kckZIQWlvQUlycmJMbWpGQmM4OGx2NjYtTWZ2dGVfQjdDLWxBcmRpeUIzN3FSMF8tRjhFaXJoWEtXcnBEelBHSllVb05icWtmTHVCclpDc3p4M1luX19SbVFjWUQ2?oc=5",
+      "titre": "Airdrops : peut-on encore gagner de l’argent grâce aux distributions de tokens ? - Traders Union",
+      "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdEtrdEs4aDd1clhBb0FGaUt2VUQzVlpSUHdYMDRpYXZUdl9FbWZLSmh2ZURESUg5OHdTOG5FcktpNXQwWXZxNkd2bVFiTUNPY0hvdU1YM3hCQko5dUt3V2hKc3dXb2k4WnFMRE1senZqREhoeUVfYzM3RmpYdWRYZF9sNkhqZw?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -14,8 +14,8 @@
     },
     {
       "source": "Airdrops gratuits France",
-      "titre": "Airdrops : peut-on encore gagner de l’argent grâce aux distributions de tokens ? - Traders Union",
-      "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdEtrdEs4aDd1clhBb0FGaUt2VUQzVlpSUHdYMDRpYXZUdl9FbWZLSmh2ZURESUg5OHdTOG5FcktpNXQwWXZxNkd2bVFiTUNPY0hvdU1YM3hCQko5dUt3V2hKc3dXb2k4WnFMRE1senZqREhoeUVfYzM3RmpYdWRYZF9sNkhqZw?oc=5",
+      "titre": "KuCoin propose une récompense en airdrop en USDT pour le trading et le parrainage sur les contrats à terme sur matières premières TradFi - Traders Union",
+      "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnJrX0RTd3Rncnc0N1pYRzZPM3pGN2ZjcUdaS1ppZ0d4bDhnMHN6cTVlZVlyTy00b3ViWDRHb0dGS29kckZIQWlvQUlycmJMbWpGQmM4OGx2NjYtTWZ2dGVfQjdDLWxBcmRpeUIzN3FSMF8tRjhFaXJoWEtXcnBEelBHSllVb05icWtmTHVCclpDc3p4M1luX19SbVFjWUQ2?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -194,6 +194,6 @@
     }
   ],
   "erreurs_sources": [
-    "Nouveaux airdrops: HTTPError: HTTP Error 429: Too Many Requests"
+    "Coinbase: HTTPError: HTTP Error 429: Too Many Requests"
   ]
 }

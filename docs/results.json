@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23T14:31:31.269264+00:00",
+  "date": "2026-12-24T14:31:37.280062+00:00",
   "avertissement": "Articles a verifier : aucune recompense garantie.",
   "opportunites": [
     {
@@ -193,7 +193,5 @@
       "compatible_kraken": null
     }
   ],
-  "erreurs_sources": [
-    "Coinbase: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "erreurs_sources": []
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01T15:29:00.131022+00:00",
+  "date": "2027-01-02T14:11:02.455616+00:00",
   "avertissement": "Articles a verifier : aucune recompense garantie.",
   "opportunites": [
     {
@@ -24,6 +24,16 @@
     },
     {
       "source": "Airdrops gratuits France",
+      "titre": "Impôt sur les airdrops de cryptos : tout ce qu'il faut savoir en 2024 - Cryptoast",
+      "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52OWtvRnpzVnRuWFhvMUdXay00cFBNTU4xQWRQajNFT2ZLRkhtUk1EUjlHRW5wdHBzTTBrVTV6SXZMVVhEZHZfcnN3NS1fTHZRWW8tdkl6UQ?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Airdrops gratuits France",
       "titre": "Fiscalité des airdrops en 2024 - 2026 : Démystifier l'airdrop et son traitement fiscal en France - Coin Academy",
       "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TkNqLUotc0V5NTJvVkE2eXNXMEVkU2ZzSzNDRVozWVRrOGI2R2oxcTh6TWUwdkxYakViUFZjcFFTUUI2QnlqRHdDcjlyX1p3U3p5SUVsSEFSWDY2MURYX2o2MFNvV1Y0VjN1dEtpbldyQWs?oc=5",
       "statut": "A verifier",
@@ -34,7 +44,7 @@
     },
     {
       "source": "Airdrops gratuits France",
-      "titre": "Variational, ZyFAI, Flop : les airdrops crypto à faire en décembre 2026 - Cryptoast",
+      "titre": "Variational, ZyFAI, Flop : les airdrops crypto à faire début 2027 - Cryptoast",
       "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IVEIwbk1DTVlFbUdtMW1FNE5kRWtkWWxoTlBYdmRXaWdqREFaUXlfejhwd2xhN0llaDNFcm5nMjB3YWZOa3h5LTZ6Z0luNWRHR1Jr?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
@@ -53,19 +63,9 @@
       "compatible_kraken": null
     },
     {
-      "source": "Recompenses crypto",
-      "titre": "What Is Binance Sharia Earn and Is Staking Halal? - Binance",
-      "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1NvVWFwdXhsTGZNUUFkY1ZaUGltcjc5Q2dCRFJndUVTcWc2c0dSODRQSUVRdGlUbGZuUm5oTkdZSnJURjUydU0yUmN0ajltZUpkbFhZWVlpdVV4dThXNi1lMHh5ZGU0MDVSX3M3S1BIN0dIX0h2UHdORjc0V1dXbFc1QkpjNjc4Y29Kdi1jZUQ4T2J3Qml3?oc=5",
-      "statut": "A verifier",
-      "categorie": "Non classe",
-      "recuperation_automatique": false,
-      "compatible_coinbase": null,
-      "compatible_kraken": null
-    },
-    {
-      "source": "Recompenses crypto",
-      "titre": "Five crypto tax tips for stress-free reporting - Bybit",
-      "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMS01NFNUdTU4SFZZUEtZXzMxbjhORkNuclFfOWFJT0ZaU3JaVHd6YnY0YjN3Q2QyV0dudThTTUwwS2dMMGxvdnBidUJWWWhGYmhmOGxmN0FXWG93dmxaalBNc2FEUVdqajk4?oc=5",
+      "source": "Airdrops gratuits France",
+      "titre": "Bitcoin gratuit : 7 façons d'en gagner en 2027 (et ce que ça rapporte vraiment) - Cryptoast",
+      "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xZ1FyOU9XeDRWX3d3bDRfWDZ3M05mOXVtWWIzMW4tdU1CMDNMbVphaWp0elNOYlhNSFFaSEZMN2cyRmczZGVGOXlUeHVFblQ3V2Y4U1pJNA?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -84,8 +84,8 @@
     },
     {
       "source": "Recompenses crypto",
-      "titre": "Comment Gagner du USDT Gratuit sur Binance : Un Guide Complet pour 2024 - Binance",
-      "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fbGZLM1BsM3NIQ3hNRW9Kd0M3UHFwLWtTVGxVdE0wa3BrMTZ4azVTeHhNYzBEQXgwb3NFYl9Cdnc3SjI1R3pTLUR3bndOUHltaDQ3Vl9HNzladXVUU01fQXVPSQ?oc=5",
+      "titre": "Five crypto tax tips for stress-free reporting - Bybit",
+      "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMS01NFNUdTU4SFZZUEtZXzMxbjhORkNuclFfOWFJT0ZaU3JaVHd6YnY0YjN3Q2QyV0dudThTTUwwS2dMMGxvdnBidUJWWWhGYmhmOGxmN0FXWG93dmxaalBNc2FEUVdqajk4?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -94,8 +94,8 @@
     },
     {
       "source": "Recompenses crypto",
-      "titre": "8 jeux gratuits qui vous permettent de gagner de l’argent - BeInCrypto",
-      "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDFMdmJUOVNVYlpveGF1VERDSG00RDcxVG5sNG1HMGlQWkVJR0gwX0N5N1BXVEg3N2UyWmFSSklsWXBJR1ZRVkM4Wmh3dGJLLUJhVEg2em92WTFRWUNoYm9ybFZMQ2lxLVBXMlJDb1ZWUThWaE5TRV9adndUVUtLazRvRVVPWTVLY3RwMHJwaw?oc=5",
+      "titre": "Comment Gagner du USDT Gratuit sur Binance : Un Guide Complet pour 2024 - Binance",
+      "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fbGZLM1BsM3NIQ3hNRW9Kd0M3UHFwLWtTVGxVdE0wa3BrMTZ4azVTeHhNYzBEQXgwb3NFYl9Cdnc3SjI1R3pTLUR3bndOUHltaDQ3Vl9HNzladXVUU01fQXVPSQ?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -113,9 +113,9 @@
       "compatible_kraken": null
     },
     {
-      "source": "Kraken",
-      "titre": "Fiscalité du staking : comment déclarer les rewards crypto ? Quel impôt payer ? - Coin Academy",
-      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dlk0MWR5cE43dHJRb3FMcXIyWWhIZ1ZCQWRRT3p3M2pEUmN3eTUtQ2JuN21vTmZxQkZBVmRIMmJCQkpOcFdUTmt6VEwzVHJ3NzVESjI5d0lvR1pyR2dlRXNkQkd4a2daaVhZRXoySzVveVU?oc=5",
+      "source": "Recompenses crypto",
+      "titre": "8 jeux gratuits qui vous permettent de gagner de l’argent - BeInCrypto",
+      "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDFMdmJUOVNVYlpveGF1VERDSG00RDcxVG5sNG1HMGlQWkVJR0gwX0N5N1BXVEg3N2UyWmFSSklsWXBJR1ZRVkM4Wmh3dGJLLUJhVEg2em92WTFRWUNoYm9ybFZMQ2lxLVBXMlJDb1ZWUThWaE5TRV9adndUVUtLazRvRVVPWTVLY3RwMHJwaw?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
@@ -126,6 +126,16 @@
       "source": "Kraken",
       "titre": "Kraken Auto Earn : générez des rendements sans effort avec vos cryptos - Cryptoast",
       "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0hCNXo1ZGZGSkV0Sk9hNXZlbTdjVDlCT0lrUVJ6dVRSU2g1bTk3UTFJTC0zc3RIeDNXOEpDcVJ2Tm9nTENGaEV0ckVxUWdMX01teVZ2a3UtLTdtaEJINUNsWkkyQWNjQVpYTThsQXR5ZC0wcGJMZTd3MEd5Rm41d1F2UQ?oc=5",
+      "statut": "A verifier",
+      "categorie": "Non classe",
+      "recuperation_automatique": false,
+      "compatible_coinbase": null,
+      "compatible_kraken": null
+    },
+    {
+      "source": "Kraken",
+      "titre": "Fiscalité du staking : comment déclarer les rewards crypto ? Quel impôt payer ? - Coin Academy",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dlk0MWR5cE43dHJRb3FMcXIyWWhIZ1ZCQWRRT3p3M2pEUmN3eTUtQ2JuN21vTmZxQkZBVmRIMmJCQkpOcFdUTmt6VEwzVHJ3NzVESjI5d0lvR1pyR2dlRXNkQkd4a2daaVhZRXoySzVveVU?oc=5",
       "statut": "A verifier",
       "categorie": "Non classe",
       "recuperation_automatique": false,
